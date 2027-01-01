@@ -1,0 +1,22 @@
+{
+  "name": "loan-emi-calculator",
+  "private": true,
+  "version": "1.0.0",
+  "description": "A clean, responsive Loan EMI Calculator built with React and Vite for Credit Samadhaan.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node --test src/utils/emiCalculator.test.js"
+  },
+  "dependencies": {
+    "lucide-react": "^0.475.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^6.2.0"
+  }
+}
